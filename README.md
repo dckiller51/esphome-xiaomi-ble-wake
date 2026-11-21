@@ -8,7 +8,7 @@ Wakes a **Xiaomi TV or box from deep standby** with an ESP32, the way its own Bl
 
 Made for [Astrion](https://github.com/dckiller51/astrion-custom-dashboard), whose Android TV pairing can't wake these TVs over the network, but it works on its own.
 
-> **Tested** on a Xiaomi Mi TV (MiTV-MSSP2, Android 9, MediaTek MT7668 Bluetooth) with its *MI RC* remote. Other Xiaomi TVs and boxes with the same chip should work: see [Will it work with mine?](#will-it-work-with-mine)
+> **Tested** on a Xiaomi Mi TV (MiTV-MSSP2, Android 9, MediaTek MT7668 Bluetooth) with its *MI RC* remote, and on a **Xiaomi Mi Box S** (thanks Xavier). Other Xiaomi TVs and boxes with the same chip should work: see [Will it work with mine?](#will-it-work-with-mine)
 
 ## How it works
 
